@@ -13,6 +13,17 @@ import sys
 
 sites_dir, fuentes, salida = sys.argv[1:4]
 
+DOC = ("discovery", "animal planet", "history", "h2", "tlc", "investigation", "a&", "smithsonian",
+       "nat geo", "national geographic", "civilization", "turbo", "science", "theater", "world", "home")
+
+
+def es_doc(n):
+    n = n.replace("&amp;", "&")
+    if "kids" in n or "disney" in n:
+        return False
+    return any(w in n for w in DOC) and not any(x in n for x in ("sport", "deport", "espn"))
+
+
 vistos = set()
 filas = []
 errores = []
@@ -26,9 +37,9 @@ for linea in open(fuentes, encoding="utf-8"):
     pais = partes[1].upper() if len(partes) > 1 else "-"
     # Opcional: "solo:espn,fox,tudn" deja únicamente los canales cuyo nombre contiene alguna de esas palabras.
     solo = []
-    for extra in partes[2:]:
-        if extra.lower().startswith("solo:"):
-            solo = [x.strip().lower() for x in extra[5:].split(",") if x.strip()]
+    resto = " ".join(partes[2:])
+    if resto.lower().startswith("solo:"):
+        solo = [x.strip().lower() for x in resto[5:].split(",") if x.strip()]
 
     base = os.path.join(sites_dir, entrada)
     if os.path.isdir(base):
@@ -55,6 +66,11 @@ for linea in open(fuentes, encoding="utf-8"):
                 if not any(w in nombre for w in solo):
                     continue
             lang = attrs.get("lang", "es")
+            # Documentales: solo se usa la programación de Latinoamérica (México/Colombia),
+            # que es la que emiten los proveedores; las de UY/AR/ES/CL/PE se descartan.
+            nom_l = re.sub(r"<[^>]+>", "", m.group(2)).strip().lower()
+            if pais not in ("MX", "CO") and es_doc(nom_l):
+                continue
             cid = f"{pais}|{site}|{sid}" if pais != "-" else f"{site}|{sid}"
             if cid in vistos:
                 continue
