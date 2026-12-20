@@ -277,16 +277,16 @@ AR|reportv.com.ar|3413	TV FAMILIA	69
 AR|reportv.com.ar|3422	HBO POP PANAMERICANO	28
 AR|reportv.com.ar|3450	FOOD NETWORK HD	78
 AR|reportv.com.ar|3467	CINECANAL	22
-AR|reportv.com.ar|3530	TLT	67
+AR|reportv.com.ar|3530	TLT	75
 AR|reportv.com.ar|374	CUBAVISION	51
-AR|reportv.com.ar|3750	TLT HD	67
+AR|reportv.com.ar|3750	TLT HD	75
 AR|reportv.com.ar|38	TV5	78
 AR|reportv.com.ar|386	DISNEY	105
 AR|reportv.com.ar|388	TELESUR	129
 AR|reportv.com.ar|3901	SHOWVEN TV	52
 AR|reportv.com.ar|396	DISCOVERY KIDS	175
 AR|reportv.com.ar|401	GOLDEN	25
-AR|reportv.com.ar|403	CARTOON NETWORK	208
+AR|reportv.com.ar|403	CARTOON NETWORK	99
 AR|reportv.com.ar|4055	BOLIVIA TV	61
 AR|reportv.com.ar|407	VIVE TV	66
 AR|reportv.com.ar|408	TELEVEN	44
@@ -510,26 +510,26 @@ CO|mi.tv|co#warner	Warner Channel	71
 CO|mi.tv|co#win-sports	Win Sports	28
 CO|mi.tv|co#win-sports-hd	Win Sports HD	28
 ES|movistarplus.es|13TV	TRECE	35
-ES|movistarplus.es|24H	24 Horas	71
-ES|movistarplus.es|A3	Antena 3	46
+ES|movistarplus.es|24H	24 Horas	64
+ES|movistarplus.es|A3	Antena 3	45
 ES|movistarplus.es|ALJAZE	Al Jazeera English	76
-ES|movistarplus.es|ANTV	Canal Sur Andalucía	35
-ES|movistarplus.es|ARAGON	Aragón TV Int	36
-ES|movistarplus.es|ARTHUR	M+ Deportes 2	7
-ES|movistarplus.es|ATRESS	Atreseries	46
-ES|movistarplus.es|AXN	AXN	38
-ES|movistarplus.es|BABY	Baby TV	270
-ES|movistarplus.es|BBC	BBC News	105
-ES|movistarplus.es|BBCEAR	BBC Earth	67
+ES|movistarplus.es|ANTV	Canal Sur Andalucía	31
+ES|movistarplus.es|ARAGON	Aragón TV Int	37
+ES|movistarplus.es|ARTHUR	M+ Deportes 2	8
+ES|movistarplus.es|ATRESS	Atreseries	44
+ES|movistarplus.es|AXN	AXN	39
+ES|movistarplus.es|BABY	Baby TV	283
+ES|movistarplus.es|BBC	BBC News	107
+ES|movistarplus.es|BBCEAR	BBC Earth	66
 ES|movistarplus.es|BBCLIF	BBC Lifestyle	60
 ES|movistarplus.es|BBDRA	BBC Series	47
-ES|movistarplus.es|BBFOO	BBC Food	65
+ES|movistarplus.es|BBFOO	BBC Food	66
 ES|movistarplus.es|BBGEA	BBC Top Gear	58
-ES|movistarplus.es|BEMAD	BE MAD	23
-ES|movistarplus.es|BL	Bloomberg	36
-ES|movistarplus.es|BOING	Boing	169
+ES|movistarplus.es|BEMAD	BE MAD	20
+ES|movistarplus.es|BL	Bloomberg	32
+ES|movistarplus.es|BOING	Boing	174
 ES|movistarplus.es|C4	Cuatro	39
-ES|movistarplus.es|CAZPES	Caza y Pesca	93
+ES|movistarplus.es|CAZPES	Caza y Pesca	94
 ES|movistarplus.es|CCTV-E	CGTN Español	98
 ES|movistarplus.es|CHAP1	M+ Liga de Campeones 2	7
 ES|movistarplus.es|CHAP10	M+ Liga de Campeones 11	6
@@ -543,110 +543,110 @@ ES|movistarplus.es|CHAP6	M+ Liga de Campeones 7	6
 ES|movistarplus.es|CHAP7	M+ Liga de Campeones 8	6
 ES|movistarplus.es|CHAP8	M+ Liga de Campeones 9	6
 ES|movistarplus.es|CHAP9	M+ Liga de Campeones 10	6
-ES|movistarplus.es|CHAPIO	M+ Liga de Campeones	34
-ES|movistarplus.es|CL13	Calle 13	48
-ES|movistarplus.es|CLANTV	Clan TVE	117
+ES|movistarplus.es|CHAPIO	M+ Liga de Campeones	35
+ES|movistarplus.es|CL13	Calle 13	49
+ES|movistarplus.es|CLANTV	Clan TVE	108
 ES|movistarplus.es|CLASSD	Classica	57
 ES|movistarplus.es|CNN	CNN Int	64
-ES|movistarplus.es|COSMO	COSMO	41
+ES|movistarplus.es|COSMO	COSMO	44
 ES|movistarplus.es|CPACCI	M+ Acción	30
-ES|movistarplus.es|CPCOLE	M+ Drama	29
-ES|movistarplus.es|CPCOME	M+ Comedia	34
-ES|movistarplus.es|CPDEP	M+ Deportes	45
-ES|movistarplus.es|DAZB2	DAZN Baloncesto 2	16
-ES|movistarplus.es|DAZB3	DAZN Baloncesto 3	15
-ES|movistarplus.es|DAZBA	DAZN Baloncesto	16
+ES|movistarplus.es|CPCOLE	M+ Drama	28
+ES|movistarplus.es|CPCOME	M+ Comedia	33
+ES|movistarplus.es|CPDEP	M+ Deportes	48
+ES|movistarplus.es|DAZB2	DAZN Baloncesto 2	14
+ES|movistarplus.es|DAZB3	DAZN Baloncesto 3	14
+ES|movistarplus.es|DAZBA	DAZN Baloncesto	15
 ES|movistarplus.es|DAZMOT	DAZN MotoGP	0
-ES|movistarplus.es|DAZN3	DAZN 3	16
-ES|movistarplus.es|DAZN4	DAZN 4	15
-ES|movistarplus.es|DAZNL2	DAZN LALIGA 2	18
-ES|movistarplus.es|DAZNLI	DAZN LALIGA	46
+ES|movistarplus.es|DAZN3	DAZN 3	14
+ES|movistarplus.es|DAZN4	DAZN 4	14
+ES|movistarplus.es|DAZNL2	DAZN LALIGA 2	16
+ES|movistarplus.es|DAZNLI	DAZN LALIGA	45
 ES|movistarplus.es|DCESP	M+ Cine Español	57
-ES|movistarplus.es|DCRMAX	DMAX	66
-ES|movistarplus.es|DIVINI	Divinity	61
-ES|movistarplus.es|DKISS	DKISS	68
-ES|movistarplus.es|DWSP	Dreamworks	114
+ES|movistarplus.es|DCRMAX	DMAX	65
+ES|movistarplus.es|DIVINI	Divinity	62
+ES|movistarplus.es|DKISS	DKISS	69
+ES|movistarplus.es|DWSP	Dreamworks	113
 ES|movistarplus.es|ENERGY	Energy	59
-ES|movistarplus.es|ENW	Euronews	199
-ES|movistarplus.es|ESP	Eurosport 1	45
-ES|movistarplus.es|ESP2	Eurosport 2	41
-ES|movistarplus.es|ETB	etb2ON	59
+ES|movistarplus.es|ENW	Euronews	196
+ES|movistarplus.es|ESP	Eurosport 1	47
+ES|movistarplus.es|ESP2	Eurosport 2	40
+ES|movistarplus.es|ETB	etb2ON	58
 ES|movistarplus.es|ETB3	etb1ON	60
-ES|movistarplus.es|EXTREM	Canal Extremadura Sat	64
+ES|movistarplus.es|EXTREM	Canal Extremadura Sat	63
 ES|movistarplus.es|FDFIC	Factoría de Ficción	38
-ES|movistarplus.es|FLIX1	Canal FlixOlé 1	35
-ES|movistarplus.es|FLIX2	Canal FlixOlé 2	33
-ES|movistarplus.es|FOXGE	STAR Channel	49
-ES|movistarplus.es|FRANCE	FRANCE24 (FR)	188
-ES|movistarplus.es|GOL	GOL	60
+ES|movistarplus.es|FLIX1	Canal FlixOlé 1	34
+ES|movistarplus.es|FLIX2	Canal FlixOlé 2	34
+ES|movistarplus.es|FOXGE	STAR Channel	51
+ES|movistarplus.es|FRANCE	FRANCE24 (FR)	186
+ES|movistarplus.es|GOL	GOL	65
 ES|movistarplus.es|GOLF+	M+ Golf	0
 ES|movistarplus.es|GOLF2	M+ Golf 2	6
-ES|movistarplus.es|INTECO	El Toro TV	49
+ES|movistarplus.es|INTECO	El Toro TV	52
 ES|movistarplus.es|INTEUA	1+1 Internacional	6
-ES|movistarplus.es|LA2	LA 2	63
+ES|movistarplus.es|LA2	LA 2	59
 ES|movistarplus.es|M1SD	DAZN 1	33
-ES|movistarplus.es|M2SD	DAZN 2	17
-ES|movistarplus.es|MAXAVA	HBO Max Avances	63
-ES|movistarplus.es|MBALC2	M+ Baloncesto 2	7
-ES|movistarplus.es|MBALC3	M+ Baloncesto 3	7
-ES|movistarplus.es|MBALCT	M+ Baloncesto	10
+ES|movistarplus.es|M2SD	DAZN 2	15
+ES|movistarplus.es|MAXAVA	HBO Max Avances	62
+ES|movistarplus.es|MBALC2	M+ Baloncesto 2	9
+ES|movistarplus.es|MBALC3	M+ Baloncesto 3	9
+ES|movistarplus.es|MBALCT	M+ Baloncesto	8
 ES|movistarplus.es|MCLAS	M+ Clásicos	30
-ES|movistarplus.es|MCOPA	Primera Federación	22
-ES|movistarplus.es|MDOC	M+ Documentales	54
-ES|movistarplus.es|MEGA	Mega	70
-ES|movistarplus.es|MELLAV	M+ Vamos 3	16
+ES|movistarplus.es|MCOPA	Primera Federación	21
+ES|movistarplus.es|MDOC	M+ Documentales	55
+ES|movistarplus.es|MEGA	Mega	68
+ES|movistarplus.es|MELLAV	M+ Vamos 3	13
 ES|movistarplus.es|MEZZLI	Mezzo Live	31
-ES|movistarplus.es|MEZZO	Mezzo	40
-ES|movistarplus.es|MHITS	M+ Hits	30
-ES|movistarplus.es|MINDI	M+ Indie	39
-ES|movistarplus.es|MLIG1	M+ LALIGA 2	12
-ES|movistarplus.es|MLIG2	M+ LALIGA 3	8
+ES|movistarplus.es|MEZZO	Mezzo	39
+ES|movistarplus.es|MHITS	M+ Hits	31
+ES|movistarplus.es|MINDI	M+ Indie	41
+ES|movistarplus.es|MLIG1	M+ LALIGA 2	8
+ES|movistarplus.es|MLIG2	M+ LALIGA 3	7
 ES|movistarplus.es|MLIG3	M+ LALIGA 4	6
-ES|movistarplus.es|MLIGA	M+ LALIGA	47
-ES|movistarplus.es|MLIGS	LALIGA TV HYPERMOTION	24
-ES|movistarplus.es|MLIGS2	LALIGA TV HYPERMOTION 2	17
+ES|movistarplus.es|MLIGA	M+ LALIGA	51
+ES|movistarplus.es|MLIGS	LALIGA TV HYPERMOTION	23
+ES|movistarplus.es|MLIGS2	LALIGA TV HYPERMOTION 2	16
 ES|movistarplus.es|MLIGS3	LALIGA TV HYPERMOTION 3	14
 ES|movistarplus.es|MORGUL	M+ Orgullo	0
-ES|movistarplus.es|MORIG	M+ Originales	67
-ES|movistarplus.es|MPLUS	Movistar Plus	47
+ES|movistarplus.es|MORIG	M+ Originales	68
+ES|movistarplus.es|MPLUS	Movistar Plus	45
 ES|movistarplus.es|MTV	MTV	78
 ES|movistarplus.es|MULTI6	M+ Deportes 7	0
 ES|movistarplus.es|MULTI8	M+ Deportes 6	6
 ES|movistarplus.es|MULTI9	M+ Deportes 8	0
 ES|movistarplus.es|MV1	M+ Estrenos	52
 ES|movistarplus.es|MVCIVA	M+ Vacaciones	0
-ES|movistarplus.es|MVF1	DAZN F1	37
-ES|movistarplus.es|NBC	CNBC	88
+ES|movistarplus.es|MVF1	DAZN F1	40
+ES|movistarplus.es|NBC	CNBC	90
 ES|movistarplus.es|NEGOTV	Negocios TV	30
-ES|movistarplus.es|NEOX	Neox	60
-ES|movistarplus.es|NICK	Nickelodeon	109
-ES|movistarplus.es|NICKJR	NICK JR	165
-ES|movistarplus.es|NOVA	Nova	51
-ES|movistarplus.es|PCM	Comedy Central	68
+ES|movistarplus.es|NEOX	Neox	69
+ES|movistarplus.es|NICK	Nickelodeon	107
+ES|movistarplus.es|NICKJR	NICK JR	164
+ES|movistarplus.es|NOVA	Nova	52
+ES|movistarplus.es|PCM	Comedy Central	72
 ES|movistarplus.es|PLAYDC	Disney Channel	152
-ES|movistarplus.es|REALM	Real Madrid TV	27
-ES|movistarplus.es|RED	Canal RED	51
-ES|movistarplus.es|SCI-FI	SYFY	49
+ES|movistarplus.es|REALM	Real Madrid TV	26
+ES|movistarplus.es|RED	Canal RED	52
+ES|movistarplus.es|SCI-FI	SYFY	51
 ES|movistarplus.es|SET	AXN Movies	30
-ES|movistarplus.es|SEXTA	La Sexta	43
-ES|movistarplus.es|SKYSHO	SkyShowtime 1	79
+ES|movistarplus.es|SEXTA	La Sexta	45
+ES|movistarplus.es|SKYSHO	SkyShowtime 1	81
 ES|movistarplus.es|SQUI	Squirrel	31
-ES|movistarplus.es|T5	Telecinco	45
+ES|movistarplus.es|T5	Telecinco	47
 ES|movistarplus.es|TCM	TCM	28
-ES|movistarplus.es|TDEP	Teledeporte	63
-ES|movistarplus.es|TELMIN	Telemadrid Int.	56
-ES|movistarplus.es|TEN	Ten	58
+ES|movistarplus.es|TDEP	Teledeporte	59
+ES|movistarplus.es|TELMIN	Telemadrid Int.	52
+ES|movistarplus.es|TEN	Ten	54
 ES|movistarplus.es|TNT	Warner TV	61
-ES|movistarplus.es|TV5	TV5MONDE	118
-ES|movistarplus.es|TVC	TV3 Cat	42
-ES|movistarplus.es|TVE	LA 1	37
-ES|movistarplus.es|TVG	TVG Europa	50
-ES|movistarplus.es|UCL	UCL	61
+ES|movistarplus.es|TV5	TV5MONDE	123
+ES|movistarplus.es|TVC	TV3 Cat	45
+ES|movistarplus.es|TVE	LA 1	39
+ES|movistarplus.es|TVG	TVG Europa	52
+ES|movistarplus.es|UCL	UCL	62
 ES|movistarplus.es|USOP11	M+ Deportes 5	6
-ES|movistarplus.es|USOP2	M+ Deportes 3	7
+ES|movistarplus.es|USOP2	M+ Deportes 3	8
 ES|movistarplus.es|USOP3	M+ Deportes 4	6
-ES|movistarplus.es|VAM2SD	M+ Vamos 2	15
-ES|movistarplus.es|VAMOSD	M+ Vamos	35
+ES|movistarplus.es|VAM2SD	M+ Vamos 2	13
+ES|movistarplus.es|VAMOSD	M+ Vamos	36
 ES|movistarplus.es|VEO7	Veo7	63
 MX|mi.tv|mx#a-e-mundo	A&E	79
 MX|mi.tv|mx#amc	AMC	39
@@ -744,13 +744,13 @@ UY|anteltv.com.uy|2sss27wq	Fix Movies	28
 UY|anteltv.com.uy|2sss2l9v	Caras y Caretas TV	0
 UY|anteltv.com.uy|2sss2lwg	Programa Diario - GH	0
 UY|anteltv.com.uy|2sss2lwp	24 hrs Gran Hermano	0
-UY|anteltv.com.uy|2sss2q50	AntelTV Internacional 1	47
+UY|anteltv.com.uy|2sss2q50	AntelTV Internacional 1	27
 UY|anteltv.com.uy|2sss2q5v	VTV Fútbol 1	13
 UY|anteltv.com.uy|2sss2qb5	VTV	40
 UY|anteltv.com.uy|2sss2qb9	VTV Plus	39
 UY|anteltv.com.uy|2sss2qbw	FixTV	48
 UY|anteltv.com.uy|2sss2qxn	AntelTV Internacional 2	24
-UY|anteltv.com.uy|2sss2qxr	VTV Fútbol 2	21
+UY|anteltv.com.uy|2sss2qxr	VTV Fútbol 2	12
 UY|cableplus.com.uy|100	AXN	56
 UY|cableplus.com.uy|1011	CITYTV	39
 UY|cableplus.com.uy|11	CANAL RURAL	87
@@ -853,7 +853,7 @@ UY|cableplus.com.uy|4226	HTV HD	6
 UY|cableplus.com.uy|4256	ANTENA3 HD	39
 UY|cableplus.com.uy|426	FX	26
 UY|cableplus.com.uy|4303	ZOOMOO HD	206
-UY|cableplus.com.uy|4312	CLAN HD	217
+UY|cableplus.com.uy|4312	CLAN HD	269
 UY|cableplus.com.uy|4367	DISNEY HD	105
 UY|cableplus.com.uy|451	STAR CHANNEL	30
 UY|cableplus.com.uy|4523	TEVÉCIUDAD HD	47
@@ -1128,105 +1128,105 @@ UY|epgshare01.online|UY1#VTV.HD.uy	VTV HD	0
 UY|epgshare01.online|UY1#VTV.uy	VTV	0
 UY|epgshare01.online|UY1#WARNER.HD.uy	WARNER HD	50
 UY|epgshare01.online|UY1#WARNER.uy	WARNER	0
-UY|programacion.tcc.com.uy|193	Canal 10 HD	37
+UY|programacion.tcc.com.uy|193	Canal 10 HD	39
 UY|programacion.tcc.com.uy|194	Canal 4 HD	34
 UY|programacion.tcc.com.uy|195	La Tele HD	40
 UY|programacion.tcc.com.uy|197	HBO 2 HD	26
-UY|programacion.tcc.com.uy|198	HBO Signature HD	35
+UY|programacion.tcc.com.uy|198	HBO Signature HD	34
 UY|programacion.tcc.com.uy|211	I-Sat SD	0
 UY|programacion.tcc.com.uy|212	Multipremier SD	32
 UY|programacion.tcc.com.uy|213	TCM SD	39
 UY|programacion.tcc.com.uy|220	FX HD	0
 UY|programacion.tcc.com.uy|221	SYFY SD	0
-UY|programacion.tcc.com.uy|263	HBO HD	26
+UY|programacion.tcc.com.uy|263	HBO HD	27
 UY|programacion.tcc.com.uy|265	Claro Sports HD	35
-UY|programacion.tcc.com.uy|266	bitMe HD	48
-UY|programacion.tcc.com.uy|268	RAI Italia HD	52
-UY|programacion.tcc.com.uy|269	TVE	56
-UY|programacion.tcc.com.uy|270	France 24 HD	200
+UY|programacion.tcc.com.uy|266	bitMe HD	50
+UY|programacion.tcc.com.uy|268	RAI Italia HD	53
+UY|programacion.tcc.com.uy|269	TVE	58
+UY|programacion.tcc.com.uy|270	France 24 HD	195
 UY|programacion.tcc.com.uy|271	RT HD	98
-UY|programacion.tcc.com.uy|272	HBO Plus HD	27
-UY|programacion.tcc.com.uy|273	AMC HD	40
-UY|programacion.tcc.com.uy|274	Cartoon Network	216
+UY|programacion.tcc.com.uy|272	HBO Plus HD	26
+UY|programacion.tcc.com.uy|273	AMC HD	41
+UY|programacion.tcc.com.uy|274	Cartoon Network	217
 UY|programacion.tcc.com.uy|275	STAR Channel HD	32
-UY|programacion.tcc.com.uy|281	TNT HD	40
+UY|programacion.tcc.com.uy|281	TNT HD	39
 UY|programacion.tcc.com.uy|282	TNT Series HD	63
-UY|programacion.tcc.com.uy|283	Space HD	35
-UY|programacion.tcc.com.uy|284	Disney Channel HD	108
-UY|programacion.tcc.com.uy|286	Disney Jr HD	127
-UY|programacion.tcc.com.uy|287	Cinemax HD	37
-UY|programacion.tcc.com.uy|288	Discovery Kids HD	179
+UY|programacion.tcc.com.uy|283	Space HD	34
+UY|programacion.tcc.com.uy|284	Disney Channel HD	109
+UY|programacion.tcc.com.uy|286	Disney Jr HD	125
+UY|programacion.tcc.com.uy|287	Cinemax HD	38
+UY|programacion.tcc.com.uy|288	Discovery Kids HD	180
 UY|programacion.tcc.com.uy|289	HGTV	88
-UY|programacion.tcc.com.uy|296	CGTN Español HD	98
-UY|programacion.tcc.com.uy|297	Cinecanal HD	25
+UY|programacion.tcc.com.uy|296	CGTN Español HD	99
+UY|programacion.tcc.com.uy|297	Cinecanal HD	26
 UY|programacion.tcc.com.uy|298	Love Nature HD	56
 UY|programacion.tcc.com.uy|299	Sun Channel HD	90
-UY|programacion.tcc.com.uy|300	Europa Europa HD	33
+UY|programacion.tcc.com.uy|300	Europa Europa HD	30
 UY|programacion.tcc.com.uy|301	IVC HD	0
 UY|programacion.tcc.com.uy|304	AXN HD	58
-UY|programacion.tcc.com.uy|305	Warner HD	69
+UY|programacion.tcc.com.uy|305	Warner HD	71
 UY|programacion.tcc.com.uy|306	Film & Arts HD	45
-UY|programacion.tcc.com.uy|308	CNN Español	58
-UY|programacion.tcc.com.uy|309	ESPN 4 HD	30
-UY|programacion.tcc.com.uy|310	Fox Sports 2 HD	29
-UY|programacion.tcc.com.uy|311	Fox Sports 3 HD	33
-UY|programacion.tcc.com.uy|312	ESPN HD	38
-UY|programacion.tcc.com.uy|313	ESPN 2 HD	41
+UY|programacion.tcc.com.uy|308	CNN Español	55
+UY|programacion.tcc.com.uy|309	ESPN 4 HD	32
+UY|programacion.tcc.com.uy|310	Fox Sports 2 HD	32
+UY|programacion.tcc.com.uy|311	Fox Sports 3 HD	34
+UY|programacion.tcc.com.uy|312	ESPN HD	39
+UY|programacion.tcc.com.uy|313	ESPN 2 HD	42
 UY|programacion.tcc.com.uy|314	ESPN 3 HD	35
-UY|programacion.tcc.com.uy|315	ESPN EXTRA	23
-UY|programacion.tcc.com.uy|316	TyC Sports HD	33
-UY|programacion.tcc.com.uy|317	Adrenalina Sports HD	30
+UY|programacion.tcc.com.uy|315	ESPN EXTRA	24
+UY|programacion.tcc.com.uy|316	TyC Sports HD	32
+UY|programacion.tcc.com.uy|317	Adrenalina Sports HD	31
 UY|programacion.tcc.com.uy|319	E!	56
 UY|programacion.tcc.com.uy|320	TruTV HD	0
-UY|programacion.tcc.com.uy|321	Food Network HD	81
+UY|programacion.tcc.com.uy|321	Food Network HD	80
 UY|programacion.tcc.com.uy|322	Paramount HD	0
-UY|programacion.tcc.com.uy|323	Allegro HD	33
-UY|programacion.tcc.com.uy|324	Golden Premier HD	28
+UY|programacion.tcc.com.uy|323	Allegro HD	32
+UY|programacion.tcc.com.uy|324	Golden Premier HD	29
 UY|programacion.tcc.com.uy|325	Golden Premier 2 HD	28
 UY|programacion.tcc.com.uy|326	Pasiones	50
-UY|programacion.tcc.com.uy|327	Las Estrellas HD	46
-UY|programacion.tcc.com.uy|329	El Gourmet HD	90
-UY|programacion.tcc.com.uy|330	Sony HD	40
-UY|programacion.tcc.com.uy|333	TV Ciudad HD	52
-UY|programacion.tcc.com.uy|334	Asuntos Publicos HD	43
+UY|programacion.tcc.com.uy|327	Las Estrellas HD	47
+UY|programacion.tcc.com.uy|329	El Gourmet HD	92
+UY|programacion.tcc.com.uy|330	Sony HD	36
+UY|programacion.tcc.com.uy|333	TV Ciudad HD	48
+UY|programacion.tcc.com.uy|334	Asuntos Publicos HD	42
 UY|programacion.tcc.com.uy|335	TCC 1	14
 UY|programacion.tcc.com.uy|336	TCC 2	6
 UY|programacion.tcc.com.uy|337	America	32
-UY|programacion.tcc.com.uy|339	TN HD	26
-UY|programacion.tcc.com.uy|384	Hola TV HD	74
-UY|programacion.tcc.com.uy|387	Baby TV	736
+UY|programacion.tcc.com.uy|339	TN HD	23
+UY|programacion.tcc.com.uy|384	Hola TV HD	76
+UY|programacion.tcc.com.uy|387	Baby TV	734
 UY|programacion.tcc.com.uy|388	Tooncast	241
-UY|programacion.tcc.com.uy|389	Cartoonito HD	317
+UY|programacion.tcc.com.uy|389	Cartoonito HD	325
 UY|programacion.tcc.com.uy|391	A3 Cine HD	30
 UY|programacion.tcc.com.uy|392	Lifetime	36
-UY|programacion.tcc.com.uy|393	A3 Series HD	38
-UY|programacion.tcc.com.uy|395	Canal 5 HD	50
-UY|programacion.tcc.com.uy|397	Studio Universal HD	32
-UY|programacion.tcc.com.uy|399	HBO Family	30
-UY|programacion.tcc.com.uy|400	HBO Mundi HD	28
+UY|programacion.tcc.com.uy|393	A3 Series HD	40
+UY|programacion.tcc.com.uy|395	Canal 5 HD	49
+UY|programacion.tcc.com.uy|397	Studio Universal HD	33
+UY|programacion.tcc.com.uy|399	HBO Family	31
+UY|programacion.tcc.com.uy|400	HBO Mundi HD	27
 UY|programacion.tcc.com.uy|401	HBO Xtreme HD	31
-UY|programacion.tcc.com.uy|402	HBO POP HD	29
+UY|programacion.tcc.com.uy|402	HBO POP HD	28
 UY|programacion.tcc.com.uy|403	Multicinema HD	30
-UY|programacion.tcc.com.uy|404	Canal a	73
+UY|programacion.tcc.com.uy|404	Canal a	74
 UY|programacion.tcc.com.uy|405	Encuentro	88
 UY|programacion.tcc.com.uy|406	Glitz	0
-UY|programacion.tcc.com.uy|409	A+V	22
+UY|programacion.tcc.com.uy|409	A+V	21
 UY|programacion.tcc.com.uy|410	TCC 3	6
-UY|programacion.tcc.com.uy|411	Cronica TV	34
-UY|programacion.tcc.com.uy|412	Deustche Welle	98
+UY|programacion.tcc.com.uy|411	Cronica TV	35
+UY|programacion.tcc.com.uy|412	Deustche Welle	99
 UY|programacion.tcc.com.uy|413	TV5	0
-UY|programacion.tcc.com.uy|414	Record Internacional	51
-UY|programacion.tcc.com.uy|415	TV Galicia	49
-UY|programacion.tcc.com.uy|416	ETB Canal Vasco	58
-UY|programacion.tcc.com.uy|417	La Nacion	22
+UY|programacion.tcc.com.uy|414	Record Internacional	53
+UY|programacion.tcc.com.uy|415	TV Galicia	46
+UY|programacion.tcc.com.uy|416	ETB Canal Vasco	59
+UY|programacion.tcc.com.uy|417	La Nacion	21
 UY|programacion.tcc.com.uy|418	C5N	28
 UY|programacion.tcc.com.uy|419	TV Chile	0
-UY|programacion.tcc.com.uy|420	Canal 26	27
-UY|programacion.tcc.com.uy|421	TV Globo	52
-UY|programacion.tcc.com.uy|422	America 24	33
-UY|programacion.tcc.com.uy|423	CNN Internacional	60
+UY|programacion.tcc.com.uy|420	Canal 26	28
+UY|programacion.tcc.com.uy|421	TV Globo	54
+UY|programacion.tcc.com.uy|422	America 24	32
+UY|programacion.tcc.com.uy|423	CNN Internacional	59
 UY|programacion.tcc.com.uy|424	Fox News	0
-UY|programacion.tcc.com.uy|426	Bloomberg	39
+UY|programacion.tcc.com.uy|426	Bloomberg	36
 UY|programacion.tcc.com.uy|427	Nick Jr.	132
 UY|programacion.tcc.com.uy|428	Nickelodeon	130
 UY|programacion.tcc.com.uy|429	MTV	0
@@ -1237,30 +1237,30 @@ UY|programacion.tcc.com.uy|433	Much Music	0
 UY|programacion.tcc.com.uy|434	MTV HD	0
 UY|programacion.tcc.com.uy|435	Playboy	85
 UY|programacion.tcc.com.uy|436	PPV 16 Brazzers	0
-UY|programacion.tcc.com.uy|437	PPV 15 Penthouse	33
+UY|programacion.tcc.com.uy|437	PPV 15 Penthouse	32
 UY|programacion.tcc.com.uy|438	PPV 14 Sextreme	39
 UY|programacion.tcc.com.uy|439	Climax	0
 UY|programacion.tcc.com.uy|440	Venus	36
 UY|programacion.tcc.com.uy|441	Universal HD	60
 UY|programacion.tcc.com.uy|443	Telemundo	0
-UY|programacion.tcc.com.uy|444	Deutsche Welle Español HD	98
-UY|programacion.tcc.com.uy|445	Telefe HD	42
+UY|programacion.tcc.com.uy|444	Deutsche Welle Español HD	99
+UY|programacion.tcc.com.uy|445	Telefe HD	44
 UY|programacion.tcc.com.uy|448	TCC VIVO	14
-UY|programacion.tcc.com.uy|450	1000xHora	85
-UY|programacion.tcc.com.uy|452	Universal Premiere	61
+UY|programacion.tcc.com.uy|450	1000xHora	86
+UY|programacion.tcc.com.uy|452	Universal Premiere	62
 UY|programacion.tcc.com.uy|453	Universal Cinema	32
 UY|programacion.tcc.com.uy|454	Universal Reality	61
-UY|programacion.tcc.com.uy|455	Universal Comedy	105
+UY|programacion.tcc.com.uy|455	Universal Comedy	106
 UY|programacion.tcc.com.uy|456	Universal Crime	65
 UY|programacion.tcc.com.uy|468	Sony Movies	43
-UY|programacion.tcc.com.uy|469	Antena 3	44
-UY|programacion.tcc.com.uy|470	Canal 9	40
+UY|programacion.tcc.com.uy|469	Antena 3	40
+UY|programacion.tcc.com.uy|470	Canal 9	39
 UY|programacion.tcc.com.uy|473	VTV HD	0
 UY|programacion.tcc.com.uy|474	VTV Plus HD	0
 UY|programacion.tcc.com.uy|475	GOL TV VO HD	0
 UY|programacion.tcc.com.uy|563	Mas Chic	0
-UY|programacion.tcc.com.uy|688	Campo Rural TV	46
-UY|programacion.tcc.com.uy|689	Univision	43
+UY|programacion.tcc.com.uy|688	Campo Rural TV	48
+UY|programacion.tcc.com.uy|689	Univision	39
 UY|programacion.tcc.com.uy|691	Kanal D	60
 UY|programacion.tcc.com.uy|737	USA	62
 epgshare01.online|DIRECTVSPORTS1#DSPORTS.(ARG).dtvsp	DSPORTS (ARG)	29
