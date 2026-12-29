@@ -7,6 +7,7 @@ A cada canal le asigna un id propio y único con el formato PAIS|sitio|site_id,
 así la app sabe de qué país es cada guía aunque la fuente no traiga un id estándar.
 """
 import glob
+import html as _html
 import os
 import re
 import sys
@@ -23,6 +24,19 @@ def es_doc(n):
         return False
     return any(w in n for w in DOC) and not any(x in n for x in ("sport", "deport", "espn"))
 
+
+REN, EXC = {}, set()
+_rp = os.path.join(os.path.dirname(os.path.abspath(fuentes)), "renombres.txt")
+if os.path.exists(_rp):
+    for _l in open(_rp, encoding="utf-8"):
+        _l = _l.rstrip("\n")
+        if not _l.strip() or _l.startswith("#"):
+            continue
+        if _l.startswith("-"):
+            EXC.add(_l[1:].strip())
+        elif "\t" in _l:
+            _a, _b = _l.split("\t", 1)
+            REN[_a.strip()] = _b.strip()
 
 vistos = set()
 filas = []
@@ -72,11 +86,12 @@ for linea in open(fuentes, encoding="utf-8"):
             if pais not in ("MX", "CO") and es_doc(nom_l):
                 continue
             cid = f"{pais}|{site}|{sid}" if pais != "-" else f"{site}|{sid}"
-            if cid in vistos:
+            if cid in vistos or cid in EXC:
                 continue
             vistos.add(cid)
+            nombre = _html.escape(REN[cid]) if cid in REN else m.group(2).strip()
             filas.append(
-                f'  <channel site="{site}" site_id="{sid}" lang="{lang}" xmltv_id="{cid}">{m.group(2).strip()}</channel>'
+                f'  <channel site="{site}" site_id="{sid}" lang="{lang}" xmltv_id="{cid}">{nombre}</channel>'
             )
             encontrados += 1
     print(f"{entrada} ({pais}): {encontrados} canales")

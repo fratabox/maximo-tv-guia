@@ -1,0 +1,10 @@
+# Correcciones de nombres según lo que realmente se emite (iptv-org/mi.tv rotula mal algunas señales).
+# "id<TAB>nuevo nombre" cambia el nombre; "-id" descarta el canal.
+# Chile: la señal rotulada "ESPN 2" es la ESPN (1) y la rotulada "ESPN" es la ESPN 2.
+CL|mi.tv|cl#espn-2	ESPN
+CL|mi.tv|cl#espn-4	ESPN 2
+# Argentina: el ESPN de mi.tv no coincide con la emisión; se usa reportv.
+-AR|mi.tv|ar#espn
+-AR|mi.tv|ar#espn-1
+-AR|mi.tv|ar#espn-2
+-AR|mi.tv|ar#espn-3
