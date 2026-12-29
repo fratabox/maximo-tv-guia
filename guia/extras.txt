@@ -13,3 +13,7 @@ anteltv.com.uy|2sss2lwg|UY|Programa Diario - GH
 anteltv.com.uy|2sss2l9v|UY|Caras y Caretas TV
 anteltv.com.uy|2sss2320|UY|CGTN Español
 anteltv.com.uy|2s684|UY|RT Español
+reportv.com.ar|6996|CL|DIRECTV SPORTS
+reportv.com.ar|6997|CL|DIRECTV SPORTS HD
+reportv.com.ar|7000|CL|DIRECTV SPORTS +
+reportv.com.ar|7001|CL|DIRECTV SPORTS + HD
